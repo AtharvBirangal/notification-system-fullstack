@@ -28,12 +28,7 @@
 
 ## Minimal setup & run (macOS / Linux / Windows)
 
-1. Clone the repo and open it:
-
-```sh
-git clone <repo-url>
-cd ivoryApp
-```
+1. Clone the repo and open it
 
 2. Install JS dependencies:
 
